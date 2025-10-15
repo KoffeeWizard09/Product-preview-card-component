@@ -1,0 +1,132 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: hsl(30, 38%, 92%);
+}
+
+main {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.component {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 10px;
+  max-width: 600px;
+}
+
+.image-section .image img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 300px;
+  border-top-left-radius: 10px;
+  border-bottom-left-radius: 10px;
+}
+
+.details-section {
+  padding: 0 40px 0 25px;
+}
+
+.details-section .text-details h6 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 400;
+  letter-spacing: 0.4rem;
+  padding: 0 0 10px 0;
+  color: hsl(228, 12%, 48%);
+}
+
+.details-section .text-details h1 {
+  font-family: "Fraunces", sans-serif;
+  padding: 10px 0 20px 0;
+  line-height: 2.1rem;
+  color: hsl(212, 21%, 14%);
+}
+
+.details-section .text-details p {
+  font-family: "Montserrat", sans-serif;
+  color: hsl(228, 12%, 48%);
+  padding: 0 0 20px 0;
+}
+
+.details-section .order-details {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 15px;
+}
+
+.details-section .order-details h2 {
+  font-family: "Fraunces", sans-serif;
+  color: hsl(158, 36%, 37%);
+}
+
+.details-section .order-details s {
+  font-family: "Montserrat", sans-serif;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: hsl(228, 12%, 48%);
+}
+
+.details-section .order-btn {
+  padding: 30px 0 10px 0;
+  white-space: nowrap;
+}
+
+.details-section .order-btn a {
+  font-family: "Montserrat", sans-serif;
+  color: #fff;
+  text-decoration: none;
+  background: hsl(158, 36%, 37%);
+  border-radius: 10px;
+  font-weight: 600;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  padding: 15px 60px;
+  gap: 10px;
+}
+
+.details-section .order-btn a:hover {
+  background: hsl(158, 42%, 18%);
+}
+
+@media (max-width: 768px) {
+  main {
+    height: 100dvh;
+  }
+
+  .component {
+    flex-direction: column;
+    margin: 20px;
+  }
+
+  .image-section .image img {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    border-bottom-left-radius: 0;
+    width: 100%;
+    height: auto;
+  }
+
+  .details-section .text-details h6 {
+    margin: 30px 0 0 0;
+  }
+
+  .details-section .order-btn a {
+    margin: 0 0 30px 0;
+  }
+}
